@@ -1,0 +1,17 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* 🔴 FLEX ve CENTER KALDIRILDI */
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+/* 🔴 Leaflet için ZORUNLU */
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
